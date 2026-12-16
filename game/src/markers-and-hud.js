@@ -93,12 +93,12 @@ export function drawHud(ctx, hunt, now) {
   const urgent = hunt.mode.timer && hunt.timeLeft < 30 && hunt.status === 'playing';
   ctx.textAlign = 'center';
   ctx.fillStyle = urgent && Math.floor(now * 2) % 2 ? '#ff4757' : '#ff5a4e';
-  rr(ctx, W / 2 - 118, 10, 236, 76, 16); ctx.fill();
-  ctx.strokeStyle = '#ffd93d'; ctx.lineWidth = 3; rr(ctx, W / 2 - 118, 10, 236, 76, 16); ctx.stroke();
+  rr(ctx, W / 2 - 142, 10, 284, 76, 16); ctx.fill();
+  ctx.strokeStyle = '#ffd93d'; ctx.lineWidth = 3; rr(ctx, W / 2 - 142, 10, 284, 76, 16); ctx.stroke();
   ctx.fillStyle = '#fff';
   ctx.font = '900 52px system-ui, sans-serif';
   ctx.fillText(`${hunt.remaining} LEFT`, W / 2, 42);
-  ctx.font = '800 15px system-ui, sans-serif'; ctx.fillStyle = '#ffe9c4';
+  ctx.font = '800 14px system-ui, sans-serif'; ctx.fillStyle = '#ffe9c4';
   ctx.fillText(`of 16 swapped details · ${hunt.found.size} circled`, W / 2, 73);
 
   // Right cluster: clock + timer bar, hearts, combo, score, hint.
